@@ -1,0 +1,50 @@
+# Node modules
+node_modules/
+
+# Next.js build output
+.next/
+
+# Production build
+out/
+
+# Log files
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor folders
+.vscode/
+.idea/
+
+# Optional caches
+.cache/
+dist/
+coverage/
+
+# MacOS system files
+.AppleDouble
+.LSOverride
+
+# Linux system files
+*~
+
+# Windows system files
+ehthumbs.db
+Desktop.ini
+
+# JetBrains IDE files
+*.iml
+*.iws
+*.ipr
